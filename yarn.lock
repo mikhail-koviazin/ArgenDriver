@@ -3921,7 +3921,7 @@ arg@^4.1.0:
 
 "argendriver-data@github:mikhail-koviazin/ArgenDriver-Data":
   version "1.0.0"
-  resolved "https://codeload.github.com/mikhail-koviazin/ArgenDriver-Data/tar.gz/bfafaf8e1d507bc2770bef7762f43ec6fda91dc3"
+  resolved "https://codeload.github.com/mikhail-koviazin/ArgenDriver-Data/tar.gz/5dea5b77d74dcde601a384ea55e99479f03c8593"
 
 argparse@^1.0.7:
   version "1.0.10"

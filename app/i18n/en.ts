@@ -92,6 +92,14 @@ const en = {
           "Nothing personal is collected and there is no advertising",
         ],
       },
+      {
+        version: "1.2.1",
+        date: "25.12.2026",
+        list: [
+          "Fixed answers whose English and Russian translations were swapped, so the wrong answer looked correct",
+          "All 460 questions checked against the Spanish text again, translations corrected in more than half of them",
+        ],
+      },
     ] as ChangelogEntry[],
   },
   settingsScreen: {
